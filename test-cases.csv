@@ -1,0 +1,13 @@
+ID,Module,Test case,Steps,Expected result,Actual result,Status
+TC01,Login,Valid login,Enter standard_user and secret_sauce then click Login,Product page is shown,,
+TC02,Login,Wrong password,Enter standard_user and a wrong password,Error message and stays on login page,,
+TC03,Login,Empty username,Leave username empty and click Login,Username required message,,
+TC04,Login,Empty password,Enter username only and click Login,Password required message,,
+TC05,Login,Locked user,Log in as locked_out_user,Locked out message,,
+TC06,Products,Sort price low to high,Choose Price (low to high),Cheapest item is first,,
+TC07,Products,Sort name Z to A,Choose Name (Z to A),Names are in reverse order,,
+TC08,Cart,Add item,Click Add to cart on one item,Cart badge shows 1,,
+TC09,Cart,Remove item,Add then remove an item,Cart badge disappears,,
+TC10,Checkout,Missing first name,Start checkout and leave first name empty,First name required message,,
+TC11,Checkout,Complete order,Fill all details and click Finish,Order confirmation is shown,,
+TC12,Logout,Log out,Open the menu and click Logout,Login page is shown,,
